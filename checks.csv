@@ -1,0 +1,26 @@
+check,case,quantity,unit,value
+1,"propane, saturated at 25 degC","vapour pressure, Peng-Robinson",bar,9.519
+2,methane at 25 degC and 100 bar,"density, ideal gas",kg/m3,64.71
+2,methane at 25 degC and 100 bar,"density, Peng-Robinson",kg/m3,77.98
+3,"flash of benzene and toluene, 50/50, 95 degC, 1 atm","vapour fraction, Raoult",-,0.4305
+3,"flash of benzene and toluene, 50/50, 95 degC, 1 atm","benzene in the vapour, Raoult",-,0.6263
+3,"flash of benzene and toluene, 50/50, 95 degC, 1 atm","vapour fraction, Peng-Robinson",-,0.4403
+3,"flash of benzene and toluene, 50/50, 95 degC, 1 atm","benzene in the vapour, Peng-Robinson",-,0.6202
+4,"pump, 10 kg/s of water from 1 to 50 bar, efficiency 75 %",power,kW,65.33
+5,"compressor, 1 kg/s of methane from 25 degC, 10 to 30 bar, 75 % isentropic","outlet temperature, ideal gas",degC,132.2
+5,"compressor, 1 kg/s of methane from 25 degC, 10 to 30 bar, 75 % isentropic","power, ideal gas",kW,257
+5,"compressor, 1 kg/s of methane from 25 degC, 10 to 30 bar, 75 % isentropic","outlet temperature, Peng-Robinson",degC,133.3
+5,"compressor, 1 kg/s of methane from 25 degC, 10 to 30 bar, 75 % isentropic","power, Peng-Robinson",kW,251.8
+6,"exchanger, oil 2 kg/s from 150 to 90 degC, water 3 kg/s from 20 degC","UA, counter-current",kW/K,2.999
+6,"exchanger, oil 2 kg/s from 150 to 90 degC, water 3 kg/s from 20 degC","UA, co-current",kW/K,3.182
+6,"exchanger, oil 2 kg/s from 150 to 90 degC, water 3 kg/s from 20 degC",water outlet temperature,degC,41.05
+7,"column, relative volatility 2.5, feed 50 % saturated liquid, products 95 % and 5 %",fewest equilibrium stages (total reflux),-,6.427
+7,"column, relative volatility 2.5, feed 50 % saturated liquid, products 95 % and 5 %",smallest reflux ratio,-,1.1
+7,"column, relative volatility 2.5, feed 50 % saturated liquid, products 95 % and 5 %","equilibrium stages at 1.5 times that reflux, reboiler included",-,11.67
+8,"first-order reaction, k = 0.005 1/s, 2 L/s, 90 % conversion",stirred tank volume,m3,3.6
+8,"first-order reaction, k = 0.005 1/s, 2 L/s, 90 % conversion",tubular reactor volume,m3,0.921
+9,"ammonia loop, 100 kmol/h feed with 1 % inert, 20 % per pass, 10 % inert in the purge",purge,kmol/h,10
+9,"ammonia loop, 100 kmol/h feed with 1 % inert, 20 % per pass, 10 % inert in the purge",ammonia made,kmol/h,45
+9,"ammonia loop, 100 kmol/h feed with 1 % inert, 20 % per pass, 10 % inert in the purge",recycle,kmol/h,390
+10,"pipe, 15 L/s of water at 20 degC, 100 m, inner diameter 100 mm, roughness 0.045 mm",friction factor (Darcy),-,0.01865
+10,"pipe, 15 L/s of water at 20 degC, 100 m, inner diameter 100 mm, roughness 0.045 mm",pressure drop,bar,0.3396
